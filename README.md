@@ -13,4 +13,4 @@ The given pictures below are of the project itself.
 ![CAD Enclosure Assembly](img/CAD.png)
 ![Concept Assembly](img/Gemini-concept-image.jpg)
 ![Schematics Assembly](img/Wiring-final.png)
-![Image Render](Project design/CAD/render.png)
+![Image Render](Project design/ CAD/render.png)
